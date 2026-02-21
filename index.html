@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDICO EXPO 2026</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-area">
+        <span class="logo-icon">🩺</span>
+        <span>MEDICO EXPO</span>
+        </div>
+            <nav id="navLinks">
+                <a href="#about">About</a>
+                <a href="#countries">Countries</a>
+                <a href="#why">Benefits</a>
+                <a href="#register">Register</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+            <button onclick="scrollToRegister()">Register Now</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" >
+        <h1>MEDICO EXPO 2026</h1>
+        <h2>Your Trusted Guide to Medical Admissions</h2>
+        <p>Meet 15+ Country Delegates & Medical Education Experts</p>
+
+        <div class="locations">
+            <span>Coimbatore</span>
+            <span>Chennai</span>
+            <span>Trichy</span>
+            <span>Madurai</span>
+            <span>Salem</span>
+        </div>
+
+        <div class="highlight-bar">
+            <span>15+ Countries</span>
+            <span>Govt & Private College Representatives</span>
+        </div>
+
+        <br>
+        <button onclick="scrollToRegister()">Register Now</button>
+
+    </section>
+
+        <!-- About Section -->
+    <section class="section fade" id="about">
+        <div class="container">
+            <h2 class="section-title">About Section / What is Medico Expo?</h2>
+            <div class="about-text">
+                A medical education exhibition for NEET aspirants & parents offering clear guidance for MBBS & BSc Nursing admissions in India & Abroad.
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Should Attend -->
+    <section class="section fade">
+        <div class="container">
+            <h2 class="section-title">Who Should Attend</h2>
+            <div class="attendee-grid">
+                <span class="attendee-tag">NEET Aspirants</span>
+                <span class="attendee-tag">Parents</span>
+                <span class="attendee-tag">MBBS / BSc Nursing Students</span>
+                <span class="attendee-tag">Students unsure about Govt vs Private vs Abroad</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countries Section (15+ countries) -->
+    <section class="section fade" id="countries">
+        <div class="container">
+            <h2 class="section-title">Explore 15+ Countries</h2>
+            <div>
+                <span class="country-pill">Georgia</span>
+                <span class="country-pill">Uzbekistan</span>
+                <span class="country-pill">Kazakhstan</span>
+                <span class="country-pill">Bulgaria</span>
+                <span class="country-pill">Nepal</span>
+                <span class="country-pill">Russia</span>
+                <span class="country-pill">Philippines</span>
+                <span class="country-pill">Kyrgyzstan</span>
+                <span class="country-pill">Egypt</span>
+                <span class="country-pill">Armenia</span>
+            </div>
+            <p class="country-note">+ many more (Usa • Uk • Germany • Italy • Australia • etc.)</p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us (cards) -->
+    <section class="section fade" id="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card"><span class="check-badge">✓</span> <h3>Official Partnerships</h3><p>Directly connected with universities & colleges</p></div>
+                <div class="feature-card"><span class="check-badge">✓</span> <h3>Personalized Counseling</h3><p>One‑to‑one guidance for your career</p></div>
+                <div class="feature-card"><span class="check-badge">✓</span> <h3>Admission & Visa Guidance</h3><p>End‑to‑end support, from application to arrival</p></div>
+                <div class="feature-card"><span class="check-badge">✓</span> <h3>Trusted Platform</h3><p>5+ years of medical admission excellence</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (short quotes) -->
+    <section class="section fade">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial"><p>“Medico Expo made my MBBS abroad so clear. I’m now in Tbilisi!”</p><footer>— Anjali, parent</footer></div>
+                <div class="testimonial"><p>“We were confused between private & abroad. Experts guided us perfectly.”</p><footer>— Ramesh, NEET aspirant</footer></div>
+                <div class="testimonial"><p>“Visa guidance was top‑notch. Highly recommend.”</p><footer>— K. Devi, student</footer></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section id="register" class="section fade">
+        <h2>Register for Medico Expo 2026</h2>
+
+        <form id="registrationForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="tel" id="mobile" placeholder="Mobile Number" required>
+            <input type="text" id="city" placeholder="City" required>
+
+            <select id="neet" required>
+                <option value="">Select NEET Status</option>
+                <option>Qualified</option>
+                <option>Not Qualified</option>
+                <option>Appearing</option>
+            </select>
+
+            <input type="text" id="college" placeholder="College Preference">
+
+            <select id="loan">
+                <option value="">Education Loan?</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+
+            <button type="submit">Submit Registration</button>
+            <p class="success" id="successMsg"></p>
+        </form>
+    </section>
+
+<!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Contact Details</h4>
+                    <p>📞 +91 98765 43210</p>
+                    <p>📧 expo@medicoexpo.in</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <p><a href="#about">About</a></p>
+                    <p><a href="#benefits">Benefits</a></p>
+                    <p><a href="#countries">Countries</a></p>
+                    <p><a href="#register">Register</a></p>
+                </div>
+                <div>
+                    <h4>Locations</h4>
+                    <p>Coimbatore · Chennai · Trichy</p>
+                    <p>Madurai · Salem</p>
+                </div>
+            </div>
+            <hr>
+            <div class="copyright">
+                © 2026 MEDICO EXPO. All rights reserved. | Trusted medical admissions guidance.
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
